@@ -1,0 +1,13 @@
+Bhopal E-Waste Collector (BPECL) - Website Setup Guide
+
+1️⃣ Go to Google Drive → Create a folder → Name it "bpecl-site"
+2️⃣ Upload both files: index.html + logo-bpecl.png
+3️⃣ Right-click the folder → Share → Anyone with link → Viewer
+4️⃣ Visit https://drv.tw → Click "Google Drive" → Allow access
+5️⃣ Select your folder (bpecl-site)
+6️⃣ Your live site link will look like: https://drv.tw/@bpecl-site/index.html
+
+Edit in index.html:
+- Replace YOUR_FORM_LINK with your Google Form URL
+- Replace 9XXXXXXXXX with your phone number
+- Replace WhatsApp link accordingly
